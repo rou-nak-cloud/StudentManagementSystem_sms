@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #ff9b31; --color-surface: #edf4f5; --color-ink: #404040; --color-emerald:#16a34a;  --color-amber:#b45309;  
+    --color-ink-strong: #002e38;
+  --font-sans: "Roboto", sans-serif; --font-display: "Manrope", sans-serif;
+  --text-h1: clamp(2.375rem, 4vw , 5rem);
+  --text-h2: clamp(1.75rem, 2.5vw , 3.375rem);
+  --text-body: clamp(0.9375rem, 0.3vw , 1.0025rem);
+}
+
+@layer base {
+  body { @apply bg-surface font-sans text-ink antialiased overflow-x-hidden; font-size: var(--text-body); }
+  h1, h2, h3 { @apply font-display font-bold text-ink-strong leading-tight; }
+  h1 { font-size: var(--text-h1); } h2 { font-size: var(--text-h2); }
+}
+
+@layer components {
+  .btn-primary { @apply  bg-amber/80 rounded-lg text-surface tracking-wider w-full cursor-pointer hover:bg-amber/90 ease-in duration-150 active:scale-[97%] }
+  .btn-secondary { @apply border border-ink-strong/25 text-ink-strong hover:bg-ink-strong/5; }
+  .btn-danger { @apply bg-rose-600/80 text-white hover:bg-rose-600; }
+}

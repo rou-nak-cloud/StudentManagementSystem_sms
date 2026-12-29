@@ -1,0 +1,25 @@
+Project:
+    Student Management System:@tag
+
+    Nested:
+    _Full Stack_ Project for _students_ keeping their tasks organized..
+        *Frontend*: _React, tailwindcss, lucide-react   _
+            Stack:@stacks
+            *React*, *tailwindcss*
+
+        TODOs:
+        Let's see how this project goes, how it feels while doing it!!
+            `code`
+        NOW:
+            _Vite_ file structure with tailwindcss integration.
+            *CSS* _custom styles_ with @theme, @base and @components for buttons
+        DONE:
+            1. Routing of Login and SignUp Page *WITH* react hook form => useForm()  @low
+        Minor_Changes:
+            ✔ Login and SignUp pages adding **show Password** means _hide or show_ feature @low @started(26-12-28 14:11) @done(26-12-28 14:28) @lasted(17m59s)
+        TimeKeeping:
+            ✔ Login,SignUp Page with routing @started(26-12-23 19:27) @done(26-12-23 20:19) @lasted(52m7s)
+        Formatting:
+            ✔ added .prettierrc file for project configuration and .prettierignore for skip or matching setup. @done(26-12-23 09:09)
+            ✔ added css compactness using userJson @done(26-12-23 09:54)
+            ✔ Proper _Folder Structure_ for frontend part @done(26-12-23 11:30)
